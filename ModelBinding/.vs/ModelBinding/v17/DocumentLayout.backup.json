@@ -1,0 +1,498 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:models\\company.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:repositories\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\data\\repositorycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:data\\repositorycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\contract\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:contract\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\dtos\\companyforcreationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:dtos\\companyforcreationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\dtos\\employeeforcreationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:dtos\\employeeforcreationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:controllers\\companiescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\demobinding.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:demobinding.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\migrations\\20260521011405_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:migrations\\20260521011405_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\migrations\\20260521015225_addcountrytocompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:migrations\\20260521015225_addcountrytocompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\migrations\\20260521015458_updatemodelscolumnandcountry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:migrations\\20260521015458_updatemodelscolumnandcountry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\contract\\irepositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:contract\\irepositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\contract\\irepositorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:contract\\irepositorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\repositories\\repositorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:repositories\\repositorymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\dtos\\employeeformanipulationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:dtos\\employeeformanipulationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\dtos\\companyforupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:dtos\\companyforupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:repositories\\repositorybase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\repositories\\companyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:repositories\\companyrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:mapping\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:dtos\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\dtos\\companydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:dtos\\companydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\dtos\\employeeforupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:dtos\\employeeforupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|c:\\users\\admin\\downloads\\modelbinding\\modelbinding\\modelbinding\\dtos\\companyformanipulationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C176243-812A-45C9-1906-B4747958E47B}|DemoBinding.csproj|solutionrelative:dtos\\companyformanipulationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:33:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c9c0ae26-aa77-11d2-b3f0-0000f87570ee}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RepositoryContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Data\\RepositoryContext.cs",
+              "RelativeDocumentMoniker": "Data\\RepositoryContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Data\\RepositoryContext.cs",
+              "RelativeToolTip": "Data\\RepositoryContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAIAwwA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:25:44.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmployeeForCreationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\EmployeeForCreationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EmployeeForCreationDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\EmployeeForCreationDto.cs",
+              "RelativeToolTip": "DTOs\\EmployeeForCreationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:59:10.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CompanyForCreationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\CompanyForCreationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CompanyForCreationDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\CompanyForCreationDto.cs",
+              "RelativeToolTip": "DTOs\\CompanyForCreationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:25:47.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Contract\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Contract\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Contract\\IEmployeeRepository.cs",
+              "RelativeToolTip": "Contract\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:11:01.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Repositories\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Repositories\\EmployeeRepository.cs",
+              "RelativeToolTip": "Repositories\\EmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:10:43.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Company.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Models\\Company.cs",
+              "RelativeDocumentMoniker": "Models\\Company.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Models\\Company.cs",
+              "RelativeToolTip": "Models\\Company.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:10:00.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeesController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAtwHkAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:10:54.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CompaniesController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Controllers\\CompaniesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CompaniesController.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Controllers\\CompaniesController.cs",
+              "RelativeToolTip": "Controllers\\CompaniesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:10:55.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:25:25.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260521015225_AddCountryToCompany.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Migrations\\20260521015225_AddCountryToCompany.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260521015225_AddCountryToCompany.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Migrations\\20260521015225_AddCountryToCompany.cs",
+              "RelativeToolTip": "Migrations\\20260521015225_AddCountryToCompany.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:59:36.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260521011405_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Migrations\\20260521011405_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260521011405_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Migrations\\20260521011405_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260521011405_InitialCreate.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAuwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:59:32.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DemoBinding.csproj",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DemoBinding.csproj",
+              "RelativeDocumentMoniker": "DemoBinding.csproj",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DemoBinding.csproj",
+              "RelativeToolTip": "DemoBinding.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-21T17:12:27.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260521015458_UpdateModelsColumnAndCountry.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Migrations\\20260521015458_UpdateModelsColumnAndCountry.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260521015458_UpdateModelsColumnAndCountry.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Migrations\\20260521015458_UpdateModelsColumnAndCountry.cs",
+              "RelativeToolTip": "Migrations\\20260521015458_UpdateModelsColumnAndCountry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:59:46.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IRepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Contract\\IRepositoryBase.cs",
+              "RelativeDocumentMoniker": "Contract\\IRepositoryBase.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Contract\\IRepositoryBase.cs",
+              "RelativeToolTip": "Contract\\IRepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:11:01.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IRepositoryManager.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Contract\\IRepositoryManager.cs",
+              "RelativeDocumentMoniker": "Contract\\IRepositoryManager.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Contract\\IRepositoryManager.cs",
+              "RelativeToolTip": "Contract\\IRepositoryManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:11:00.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-21T02:34:12.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RepositoryManager.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Repositories\\RepositoryManager.cs",
+              "RelativeDocumentMoniker": "Repositories\\RepositoryManager.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Repositories\\RepositoryManager.cs",
+              "RelativeToolTip": "Repositories\\RepositoryManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:10:44.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeForManipulationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\EmployeeForManipulationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EmployeeForManipulationDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\EmployeeForManipulationDto.cs",
+              "RelativeToolTip": "DTOs\\EmployeeForManipulationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:59:09.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CompanyForUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\CompanyForUpdateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CompanyForUpdateDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\CompanyForUpdateDto.cs",
+              "RelativeToolTip": "DTOs\\CompanyForUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:25:59.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "RepositoryBase.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Repositories\\RepositoryBase.cs",
+              "RelativeDocumentMoniker": "Repositories\\RepositoryBase.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Repositories\\RepositoryBase.cs",
+              "RelativeToolTip": "Repositories\\RepositoryBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:10:43.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CompanyRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Repositories\\CompanyRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\CompanyRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Repositories\\CompanyRepository.cs",
+              "RelativeToolTip": "Repositories\\CompanyRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:10:41.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Models\\Employee.cs",
+              "RelativeToolTip": "Models\\Employee.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T17:10:31.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Mapping\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Mapping\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\Mapping\\MappingProfile.cs",
+              "RelativeToolTip": "Mapping\\MappingProfile.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:59:24.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmployeeDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\EmployeeDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EmployeeDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\EmployeeDto.cs",
+              "RelativeToolTip": "DTOs\\EmployeeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:59:08.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CompanyDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\CompanyDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CompanyDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\CompanyDto.cs",
+              "RelativeToolTip": "DTOs\\CompanyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:25:46.903Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EmployeeForUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\EmployeeForUpdateDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\EmployeeForUpdateDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\EmployeeForUpdateDto.cs",
+              "RelativeToolTip": "DTOs\\EmployeeForUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T16:59:11.506Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CompanyForManipulationDto.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\CompanyForManipulationDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CompanyForManipulationDto.cs",
+              "ToolTip": "C:\\Users\\Admin\\Downloads\\ModelBinding\\ModelBinding\\ModelBinding\\DTOs\\CompanyForManipulationDto.cs",
+              "RelativeToolTip": "DTOs\\CompanyForManipulationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T13:25:55.872Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 64,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

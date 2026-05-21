@@ -1,0 +1,27 @@
+﻿using ModelBinding.Contracts;
+using ModelBinding.Data;
+using ModelBinding.Models;
+
+namespace ModelBinding.Repositories
+{
+    public class CompanyRepository : RepositoryBase<Company>, ICompanyRepository
+    {
+        public CompanyRepository(RepositoryContext repositoryContext)
+            : base(repositoryContext)
+        {
+        }
+
+        public IEnumerable<Company> GetAllCompanies(bool trackChanges) =>
+            FindAll(trackChanges)
+            .OrderBy(c => c.Name)
+            .ToList();
+
+        public Company GetCompany(Guid companyId, bool trackChanges) =>
+            FindByCondition(c => c.Id.Equals(companyId), trackChanges)
+            .SingleOrDefault()!;
+
+        public void CreateCompany(Company company) => Create(company);
+
+        public void DeleteCompany(Company company) => Delete(company);
+    }
+}
